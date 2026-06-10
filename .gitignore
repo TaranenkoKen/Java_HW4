@@ -28,4 +28,4 @@ bin/
 
 *.db
 !*.mv.db
-spacetravel.trace.db
+spacetravel.mv.db
